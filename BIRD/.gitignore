@@ -1,0 +1,9 @@
+# 100MB를 넘거나 다시 만들 수 있는 대용량 산출물은 저장소에 넣지 않는다
+crawl_bird_recv_features/bird_recv_outputs/01_recv_feature_points.csv
+crawl_bird_recv_features/bird_recv_outputs/02_recv_feature_segments.csv
+crawl_bird_recv_features/bird_recv_outputs/06_recv_feature_points.geojson
+crawl_bird_recv_features/bird_recv_outputs/07_recv_feature_lines.geojson
+crawl_bird_recv_features/bird_recv_outputs/99_failed_recv_ids.csv
+crawl_bird_recv_features/bird_recv_outputs/bird_tracking_analysis.csv
+data_preprocessed/
+migratory_bird_habitat.csv
